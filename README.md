@@ -1,12 +1,12 @@
 # Suya Yazı
 
 <p align="center">
-  <a href="suya-yazi.mp4"><img src="onizleme.webp" width="324" alt="Harflerden bir damla suya düşer; ebruya, laleye ve İstanbul gecesine dönüşür"></a>
+  <img src="onizleme.webp" width="324" alt="Harflerden bir damla suya düşer; ebruya, laleye ve İstanbul gecesine dönüşür">
 </p>
 
 18 saniyelik, kesintisiz dönen bir kod animasyonu. Koddan kopan harfler bir mürekkep damlasında toplanır. Damla suya düşünce, içi kodun kendi yazısıyla dolu bir ebru açılır. Desen taranır, burulur, laleye dönüşüp sudan kalkar; İstanbul silüetinin üstünde, mahyada "merhaba dünya" yanar. Sonunda laleler harflere dağılıp koda geri yağar.
 
-**[Sesli video](suya-yazi.mp4)** · 1080×1920, 60 fps, 29 MB
+**[Sesli videoyu indir](suya-yazi.mp4?raw=true)** · 1080×1920, 60 fps, 29 MB
 
 ## Ekrandaki kod gerçek
 
