@@ -6,7 +6,7 @@
 
 18 saniyelik, kesintisiz dönen bir kod animasyonu. Koddan kopan harfler bir mürekkep damlasında toplanır. Damla suya düşünce, içi kodun kendi yazısıyla dolu bir ebru açılır. Desen taranır, burulur, laleye dönüşüp sudan kalkar; İstanbul silüetinin üstünde, mahyada "merhaba dünya" yanar. Sonunda laleler harflere dağılıp koda geri yağar.
 
-**[Sesli videoyu indir](suya-yazi.mp4?raw=true)** · 1080×1920, 60 fps, 29 MB
+**[Sesli izle](https://0lilac0.github.io/suya-yazi/)** · [Videoyu indir](suya-yazi.mp4?raw=true) (1080×1920, 60 fps, 29 MB)
 
 ## Ekrandaki kod gerçek
 
